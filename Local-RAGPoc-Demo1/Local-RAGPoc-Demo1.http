@@ -1,0 +1,6 @@
+@Local_RAGPoc_Demo1_HostAddress = http://localhost:5225
+
+GET {{Local_RAGPoc_Demo1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

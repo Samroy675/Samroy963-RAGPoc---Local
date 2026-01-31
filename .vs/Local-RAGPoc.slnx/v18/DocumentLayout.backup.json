@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\embeddings\\ollamaembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\embeddings\\ollamaembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\embeddings\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\embeddings\\iembeddingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\retrieval\\inmemoryvectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\retrieval\\inmemoryvectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\retrieval\\ivectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\retrieval\\ivectorstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\chunking\\textchunker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\chunking\\textchunker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\models\\vectordocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\models\\vectordocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\data\\company-policies.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\data\\company-policies.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\generation\\ollamachatcompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\generation\\ollamachatcompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\generation\\ichatcompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\generation\\ichatcompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\ragpoc.core\\retrieval\\similaritycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\ragpoc.core\\retrieval\\similaritycalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|c:\\users\\samro\\source\\repos\\local-ragpoc\\local-ragpoc-demo1\\local-ragpoc-demo1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B227E452-CBEE-B053-2B78-2F34A6656C9D}|Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj|solutionrelative:local-ragpoc-demo1\\local-ragpoc-demo1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T09:59:06.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeedController.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Controllers\\SeedController.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\Controllers\\SeedController.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Controllers\\SeedController.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\Controllers\\SeedController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T08:37:50.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmbeddingService.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\IEmbeddingService.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\IEmbeddingService.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\IEmbeddingService.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\IEmbeddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T07:57:09.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OllamaEmbeddingService.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\OllamaEmbeddingService.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\OllamaEmbeddingService.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\OllamaEmbeddingService.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Embeddings\\OllamaEmbeddingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T07:58:44.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Program.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\Program.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Program.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T07:32:23.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InMemoryVectorStore.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\InMemoryVectorStore.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\InMemoryVectorStore.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\InMemoryVectorStore.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\InMemoryVectorStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T08:35:39.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IVectorStore.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\IVectorStore.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\IVectorStore.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\IVectorStore.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\IVectorStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T10:57:28.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TextChunker.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Chunking\\TextChunker.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Chunking\\TextChunker.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Chunking\\TextChunker.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Chunking\\TextChunker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T08:34:59.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VectorDocument.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Models\\VectorDocument.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Models\\VectorDocument.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Models\\VectorDocument.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Models\\VectorDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T08:34:18.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OllamaChatCompletionService.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\OllamaChatCompletionService.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\OllamaChatCompletionService.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\OllamaChatCompletionService.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\OllamaChatCompletionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T09:45:33.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "company-policies.txt",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Data\\company-policies.txt",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\Data\\company-policies.txt",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Data\\company-policies.txt",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\Data\\company-policies.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-31T10:19:29.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IChatCompletionService.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\IChatCompletionService.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\IChatCompletionService.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\IChatCompletionService.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Generation\\IChatCompletionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T09:44:05.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SimilarityCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\SimilarityCalculator.cs",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\SimilarityCalculator.cs",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\SimilarityCalculator.cs",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\RAGPoc.Core\\Retrieval\\SimilarityCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T09:00:59.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Local-RAGPoc-Demo1",
+              "DocumentMoniker": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj",
+              "RelativeDocumentMoniker": "Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj",
+              "ToolTip": "C:\\Users\\samro\\source\\repos\\Local-RAGPoc\\Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj",
+              "RelativeToolTip": "Local-RAGPoc-Demo1\\Local-RAGPoc-Demo1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-31T07:43:14.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

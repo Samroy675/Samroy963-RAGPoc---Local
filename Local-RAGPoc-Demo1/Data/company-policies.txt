@@ -1,0 +1,30 @@
+Company Policies – Internal Document
+
+1. Leave Policy
+All full-time employees are entitled to annual leave as per company policy.
+Junior developers become eligible for leave encashment after completing one year of continuous service.
+Leave encashment requests must be submitted through the HR portal.
+Manager approval is mandatory for all leave encashment requests.
+Approved encashment amounts are processed in the monthly payroll cycle.
+
+2. Work From Home Policy
+Employees are allowed to work from home based on project requirements and manager approval.
+A maximum of two work-from-home days per week is permitted unless otherwise approved.
+Employees must be available during core working hours while working remotely.
+
+3. Attendance Policy
+Employees are expected to log in during standard working hours.
+Any planned absence must be communicated to the reporting manager in advance.
+Unauthorized absences may lead to disciplinary action.
+
+4. Performance Review Policy
+Performance reviews are conducted on a quarterly basis.
+Employee performance is evaluated based on technical skills, collaboration, and delivery quality.
+Feedback from managers and peers is considered during the review process.
+
+5. Code of Conduct
+All employees must follow professional conduct within and outside the organization.
+Confidential company information must not be shared with external parties.
+Violation of company policies may result in disciplinary action.
+
+End of Document
